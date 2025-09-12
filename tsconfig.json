@@ -1,5 +1,9 @@
 {
   "extends": "@react-native/typescript-config",
+  // "compilerOptions": {
+  //   // 👇 Add this block to tell TS where to look for custom types
+  //   "typeRoots": ["./node_modules/@types", "./@types"]
+  // },
   "include": ["**/*.ts", "**/*.tsx"],
   "exclude": ["**/node_modules", "**/Pods"]
 }
